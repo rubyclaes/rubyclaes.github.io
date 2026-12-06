@@ -323,6 +323,14 @@ const CONTENT = {
           }
         },
         {
+          en: "images/portfolio/1/PO4_log_notitle.png",
+          de: "",
+          caption: {
+            en: "Sedimentological Characteristics and Statistical Parameters of Core PO4 in Pounta Viglafia Bay, Greece",
+            de: "Sedimentologische Merkmale und Statistische Parameter von Bohrkern PO4 in Pounta Viglafia Bay, Griechenland"
+          }
+        },
+        {
           en: "images/portfolio/1/log_bigger_FINAL.png",
           de: "",
           caption: {
@@ -332,8 +340,8 @@ const CONTENT = {
         }
       ],
       title: {
-        en: "Bachelor thesis (in progress) - Sedimentological features of Paleotsunamis in Greece",
-        de: "Bachelorarbeit (in Arbeit) - Sedimentologische Merkmale von unbekannte Tsunamiereignisse in Griechenland."
+        en: "Bachelor thesis - Sedimentological features of Paleotsunamis in Greece",
+        de: "Bachelorarbeit - Sedimentologische Merkmale von unbekannte Tsunamiereignisse in Griechenland."
       },
       tag: {
         en: "RWTH Aachen",
