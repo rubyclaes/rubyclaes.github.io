@@ -323,19 +323,19 @@ const CONTENT = {
           }
         },
         {
-          en: "images/portfolio/1/PO4_log_notitle.png",
+          en: "images/portfolio/1/PO4_log_new.png",
           de: "",
           caption: {
             en: "Sedimentological Characteristics and Statistical Parameters of Core PO4 in Pounta Viglafia Bay, Greece",
-            de: "Sedimentologische Merkmale und Statistische Parameter von Bohrkern PO4 in Pounta Viglafia Bay, Griechenland"
+            de: "Sedimentologische Merkmale und Statistische Parameter von Bohrkern PO4 in Pounta Viglafia Bay, Griechenland\n\n"
           }
         },
         {
-          en: "images/portfolio/1/log_bigger_FINAL.png",
+          en: "images/portfolio/1/Po10_log.png",
           de: "",
           caption: {
             en: "Sedimentological Characteristics and Statistical Parameters of Core PO10 in Pounta Viglafia Bay, Greece",
-            de: "Sedimentologische Merkmale und Statistische Parameter von Bohrkern PO10 in Pounta Viglafia Bay, Griechenland"
+            de: "Sedimentologische Merkmale und Statistische Parameter von Bohrkern PO10 in Pounta Viglafia Bay, Griechenland\n\n"
           }
         }
       ],
