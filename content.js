@@ -340,8 +340,8 @@ const CONTENT = {
         de: "RWTH Aachen"
       },
       description: {
-        en: "Visualisation of geological and sedimentary features of study area (Peloponnese, Greece) ",
-        de: "Visualisierung der geologischen und sedimentologischen Merkmale des Untersuchungsgebiet (Peloponnes, Griechenland)"
+        en: "This study investigates potential tsunami deposits in two sediment cores (PO4 and PO10) from Pounta Viglafia Bay, southeastern Peloponnese, Greece. Using lithostratigraphic descriptions, grain-size analysis, magnetic susceptibility measurements and radiocarbon dating, the thesis aims to characterise the sedimentological properties of high-energy event deposits and assess their potential origin. By comparing the sediment characteristics with established criteria for tsunami and storm deposits, as well as regional tsunami records and previous research, the study contributes to a better understanding of past marine inundation events in the eastern Mediterranean.",
+        de: "Diese Arbeit untersucht potenzielle Tsunamiablagerungen anhand zweier Sedimentkerne (PO4 und PO10) aus der Bucht von Pounta Viglafia im Südosten der Peloponnes, Griechenland. Mithilfe lithostratigraphischer Beschreibungen, Korngrößenanalysen, magnetischer Suszeptibilitätsmessungen und Radiokarbondatierungen werden die sedimentologischen Eigenschaften hochenergetischer Ablagerungen charakterisiert und hinsichtlich ihrer möglichen Entstehung untersucht. Durch den Vergleich mit etablierten Kriterien zur Identifizierung von Tsunami- und Sturmablagerungen sowie regionalen Tsunami-Archive und bisherigen Forschungsergebnissen soll die Arbeit zum Verständnis vergangener mariner Überflutungsereignisse im östlichen Mittelmeer beitragen."
       }
     },
     {
