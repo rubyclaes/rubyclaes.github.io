@@ -298,6 +298,24 @@ const CONTENT = {
   ],
   projects: [
     {
+      folder: "6",
+      tools: [],
+      skills: [],
+      images: [],
+      title: {
+        en: "",
+        de: ""
+      },
+      tag: {
+        en: "",
+        de: ""
+      },
+      description: {
+        en: "",
+        de: ""
+      }
+    },
+    {
       folder: "1",
       tools: [
         "QGIS",
