@@ -74,7 +74,7 @@ const UI = {
     de: "Auswahl aktueller Arbeiten. Mehr Kontext im {cv}."
   },
   cvLink: {
-    en: "full CV",
+    en: "Full CV",
     de: "Lebenslauf"
   },
   fullCv: {
@@ -201,12 +201,12 @@ const CONTENT = {
     de: "Essen, Deutschland"
   },
   shortProfile: {
-    en: "I am currently completing my Applied Geography degree in Germany and will be available for entry-level opportunities from early 2027, following the completion of my mandatory internship and Bachelor’s thesis. I am open to opportunities across Europe and Australia, with particular interest in Brisbane and roles within commuting distance of the NSW Central Coast.",
-    de: "Derzeit absolviere ich mein Studium der Angewandten Geographie in Deutschland und stehe nach Abschluss meines Pflichtpraktikums und meiner Bachelorarbeit ab Anfang 2027 für den Berufseinstieg zur Verfügung. Ich bin flexibel hinsichtlich des Standorts und offen für Positionen in Europa, mit besonderem Interesse an Deutschland und dem deutschsprachigen Raum."
+    en: "I have completed my Applied Geography degree in Germany and will be available for entry-level opportunities from early 2027. I am open to opportunities across Europe and Australia, with particular interest in Brisbane and roles within commuting distance of the NSW Central Coast.",
+    de: "Ich habe mein Studium der Angewandten Geographie an der RWTH Aachen absolviert und stehe ab Anfang 2027 für den Berufseinstieg zur Verfügung. Ich bin flexibel hinsichtlich des Standorts und offen für Positionen in Europa, mit besonderem Interesse an Deutschland und dem deutschsprachigen Raum."
   },
   fullProfile: {
-    en: "Final-year B.Sc. Applied Geography student at RWTH Aachen University, expected to graduate in late 2026, with a broad academic background in GIS, geospatial data analysis, cartography, remote sensing, climatology, physical and human geography, and environmental and landscape analysis. I have a strong particular interest in GIS and cartography, especially in transforming spatial data into clear, informative and visually compelling outputs.\n\nI am seeking an entry-level or graduate position in Europe or Australia where I can apply my geographical and analytical skills while continuing to develop professionally. GIS and spatial work are my particular area of interest, but I am also open to roles that draw on my broader background in geoscience, environmental applications and field-based geography. Through university projects, fieldwork and practical coursework, I have developed experience working with geospatial data, GIS software, remote sensing and geographical field methods.\n\nAs an Australian–Belgian dual citizen, I have full working rights in Australia and am open to relocating for the right opportunity. I am particularly interested in roles that allow me to combine technical GIS skills with broader geographical and environmental knowledge.\n",
-    de: "Geographiestudentin im letzten Bachelorjahr (B.Sc. Angewandte Geographie, RWTH Aachen University) mit voraussichtlichem Studienabschluss Ende 2026 und einem breit gefächerten fachlichen Hintergrund in GIS, Geodatenanalyse, Kartografie, Fernerkundung, Klimatologie, physischer Geographie, Humangeographie sowie Umwelt- und Landschaftsanalyse. Mein besonderes Interesse gilt GIS und Kartografie, insbesondere der Aufbereitung räumlicher Daten zu aussagekräftigen, übersichtlichen und visuell ansprechenden Karten und Analysen.\n\nFür meinen Berufseinstieg suche ich eine Einstiegs- oder Graduate-Position in Europa, in der ich meine geographischen und analytischen Kenntnisse praktisch anwenden und weiterentwickeln kann. Dabei liegt mein Schwerpunkt auf GIS und räumlicher Datenanalyse, gleichzeitig bin ich offen für Tätigkeiten, die meine weiteren fachlichen Kenntnisse aus den Geowissenschaften, der Umweltplanung und der angewandten Geographie einbeziehen.\n\nDurch Studienprojekte, Geländepraktika und Exkursionen konnte ich praktische Erfahrungen im Umgang mit Geodaten, GIS-Software, Fernerkundung sowie verschiedenen geographischen und geowissenschaftlichen Feldmethoden sammeln. Ich arbeite mich schnell in neue Software und Methoden ein und möchte meine vielseitigen Kenntnisse gerne in einem praxisorientierten Arbeitsumfeld einsetzen."
+    en: "B.Sc. Applied Geography graduate at RWTH Aachen University, with a broad academic background in GIS, geospatial data analysis, cartography, remote sensing, climatology, physical and human geography, and environmental and landscape analysis. I have a strong particular interest in GIS and cartography, especially in transforming spatial data into clear, informative and visually compelling outputs.\n\nI am seeking an entry-level or graduate position in Europe or Australia where I can apply my geographical and analytical skills while continuing to develop professionally. GIS and spatial work are my particular area of interest, but I am also open to roles that draw on my broader background in geoscience, environmental applications and field-based geography. Through university projects, fieldwork and practical coursework, I have developed experience working with geospatial data, GIS software, remote sensing and geographical field methods.\n\nAs an Australian–Belgian dual citizen, I have full working rights in Australia and am open to relocating for the right opportunity. I am particularly interested in roles that allow me to combine technical GIS skills with broader geographical and environmental knowledge.\n",
+    de: "B.Sc. Geographie Bachelorentin der RWTH Aachen Universität, mit einem breit gefächerten fachlichen Hintergrund in GIS, Geodatenanalyse, Kartografie, Fernerkundung, Klimatologie, physischer Geographie, Humangeographie sowie Umwelt- und Landschaftsanalyse. Mein besonderes Interesse gilt GIS und Kartografie, insbesondere der Aufbereitung räumlicher Daten zu aussagekräftigen, übersichtlichen und visuell ansprechenden Karten und Analysen.\n\nFür meinen Berufseinstieg suche ich eine Einstiegs- oder Graduate-Position in Europa, in der ich meine geographischen und analytischen Kenntnisse praktisch anwenden und weiterentwickeln kann. Dabei liegt mein Schwerpunkt auf GIS und räumlicher Datenanalyse, gleichzeitig bin ich offen für Tätigkeiten, die meine weiteren fachlichen Kenntnisse aus den Geowissenschaften, der Umweltplanung und der angewandten Geographie einbeziehen.\n\nDurch Studienprojekte, Geländepraktika und Exkursionen konnte ich praktische Erfahrungen im Umgang mit Geodaten, GIS-Software, Fernerkundung sowie verschiedenen geographischen und geowissenschaftlichen Feldmethoden sammeln. Ich arbeite mich schnell in neue Software und Methoden ein und möchte meine vielseitigen Kenntnisse gerne in einem praxisorientierten Arbeitsumfeld einsetzen."
   },
   skills: [
     {
@@ -348,8 +348,8 @@ const CONTENT = {
         de: "RWTH Aachen"
       },
       description: {
-        en: "This study investigates potential tsunami deposits in two sediment cores (PO4 and PO10) from Pounta Viglafia Bay, southeastern Peloponnese, Greece. Using lithostratigraphic descriptions, grain-size analysis, magnetic susceptibility measurements and radiocarbon dating, the thesis aims to characterise the sedimentological properties of high-energy event deposits and assess their potential origin. By comparing the sediment characteristics with established criteria for tsunami and storm deposits, as well as regional tsunami records and previous research, the study contributes to a better understanding of past marine inundation events in the eastern Mediterranean.",
-        de: "Diese Arbeit untersucht potenzielle Tsunamiablagerungen anhand zweier Sedimentkerne (PO4 und PO10) aus der Bucht von Pounta Viglafia im Südosten der Peloponnes, Griechenland. Mithilfe lithostratigraphischer Beschreibungen, Korngrößenanalysen, magnetischer Suszeptibilitätsmessungen und Radiokarbondatierungen werden die sedimentologischen Eigenschaften hochenergetischer Ablagerungen charakterisiert und hinsichtlich ihrer möglichen Entstehung untersucht. Durch den Vergleich mit etablierten Kriterien zur Identifizierung von Tsunami- und Sturmablagerungen sowie regionalen Tsunami-Archive und bisherigen Forschungsergebnissen soll die Arbeit zum Verständnis vergangener mariner Überflutungsereignisse im östlichen Mittelmeer beitragen."
+        en: "This study investigates potential tsunami deposits in two sediment cores (PO4 and PO10) from Pounta Viglafia Bay, southeastern Peloponnese, Greece. Using lithostratigraphic descriptions, grain-size analysis, magnetic susceptibility measurements and radiocarbon dating, the thesis aims to characterise the sedimentological properties of high-energy event deposits and assess their potential origin. By comparing the sediment characteristics with established criteria for tsunami and storm deposits, as well as regional tsunami records and previous research, the study contributes to a better understanding of past marine inundation events in the eastern Mediterranean.\n\n(German) Grade: 1.7 ",
+        de: "Diese Arbeit untersucht potenzielle Tsunamiablagerungen anhand zweier Sedimentkerne (PO4 und PO10) aus der Bucht von Pounta Viglafia im Südosten der Peloponnes, Griechenland. Mithilfe lithostratigraphischer Beschreibungen, Korngrößenanalysen, magnetischer Suszeptibilitätsmessungen und Radiokarbondatierungen werden die sedimentologischen Eigenschaften hochenergetischer Ablagerungen charakterisiert und hinsichtlich ihrer möglichen Entstehung untersucht. Durch den Vergleich mit etablierten Kriterien zur Identifizierung von Tsunami- und Sturmablagerungen sowie regionalen Tsunami-Archive und bisherigen Forschungsergebnissen soll die Arbeit zum Verständnis vergangener mariner Überflutungsereignisse im östlichen Mittelmeer beitragen.\n\nNote: 1.7 "
       }
     },
     {
@@ -427,7 +427,7 @@ const CONTENT = {
       },
       description: {
         en: "Where was Game of Thrones filmed in Northern Ireland, and in which landscapes? Locations were extracted from various datasets and published sources were mapped in QGIS and categorized by setting (coast, upland, river, castle). \n\n(German) Grade: 1.7 ",
-        de: "Wo wurde Game of Thrones in Nordirland gedreht, und in welchen Landschaften? Drehorte wurden aus unterschiedliche Datensets und veröffentlichten Quellen entnommen und in QGIS kartiert und nach natürliche Landschaft gegliedert (Küste, Gebirge, Fluss, Burg). \n\nNote 1,7"
+        de: "Wo wurde Game of Thrones in Nordirland gedreht, und in welchen Landschaften? Drehorte wurden aus unterschiedliche Datensets und veröffentlichten Quellen entnommen und in QGIS kartiert und nach natürliche Landschaft gegliedert (Küste, Gebirge, Fluss, Burg). \n\nNote: 1,7"
       }
     },
     {
@@ -553,8 +553,8 @@ const CONTENT = {
           de: "Schwerpunkte: GIS, Geodatenanalyse, Humangeographie und Physische Geographie, Stadtgeographie und Klimatologie; Nebenfach Geowissenschaften und Wahlpflichtfach in Georisiken"
         },
         {
-          en: "Currently working on my bachelor thesis and completing a mandatory industry internship from October 2026.",
-          de: "Arbeite derzeit an meiner Bachelorarbeit und absolviere ab Oktober 2026 mein Pflichtpraktikum. "
+          en: "Thesis: Sedimentological features of paleotsunami events in Greece. \n",
+          de: "Abschlussarbeit: Sedimentologische Merkmale von Paleotsunamis in Griechenland."
         }
       ]
     },
@@ -595,8 +595,8 @@ const CONTENT = {
       },
       bullets: [
         {
-          en: "6-week Internship in the field of geomonitoring and geodata ",
-          de: "6-Wöchiger Praktikum im Bereich Geomonitoring und Geodaten "
+          en: "6-week Internship in the field of geoinformation and geomonitoring",
+          de: "6-Wöchiger Praktikum im Bereich Geoinformation und Geomonitoring "
         }
       ]
     },
