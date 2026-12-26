@@ -299,12 +299,17 @@ const CONTENT = {
   projects: [
     {
       folder: "6",
-      tools: [],
+      tools: [
+        "QGIS",
+        "Python",
+        "Excel",
+        "FME"
+      ],
       skills: [],
       images: [],
       title: {
-        en: "",
-        de: ""
+        en: "RWE Geothermal Project ",
+        de: "RWE Geothermie Projekt "
       },
       tag: {
         en: "",
